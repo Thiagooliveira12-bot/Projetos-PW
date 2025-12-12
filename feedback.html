@@ -1,0 +1,128 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Feedback</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #1e1c1c, #9d0c0c);
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+    }
+
+    .container {
+      margin: auto;
+      background: #fff;
+      padding: 25px 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      width: 700px;
+    }
+
+    h2 {
+      color: #B22222;
+      margin-bottom: 10px;
+      border-left: 4px solid #B22222;
+      padding-left: 8px;
+      font-size: 20px;
+    }
+
+    label {
+      font-weight: bold;
+      color: #333;
+    }
+
+    input, select, button, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+      outline: none;
+      transition: all 0.3s ease;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: #B22222;
+      box-shadow: 0 0 6px rgba(178, 34, 34, 0.5);
+    }
+
+    input[type="radio"], input[type="checkbox"] {
+      width: auto;
+      margin-right: 6px;
+    }
+
+    textarea {
+      height: 130px;
+      resize: none;
+      padding: 12px;
+      font-size: 14px;
+    }
+
+    button {
+      background: #B22222;
+      color: white;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #8b1a1a;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <div class="container">
+    <form action="enviado.html" method="post" enctype="multipart/form-data">
+
+      <h2>Feedback</h2>
+
+      <label for="nome">Nome:</label>
+      <input type="text" name="nome" placeholder="Seu nome" id="nome" maxlength="18" required>
+
+      <label for="email">Email:</label>
+      <input type="email" name="email" placeholder="Insira seu email" id="email" required>
+
+      <label for="Data_nascimento">Ano de nascimento:</label>
+      <input type="date" name="Data_nascimento" id="Data_nascimento" required>
+
+      <h2>Seu sexo</h2>
+      <p><input type="radio" name="Sexo" value="Masculino"> Masculino</p>
+      <p><input type="radio" name="Sexo" value="Feminino"> Feminino</p>
+      <p><input type="radio" name="Sexo" value="NaoDizer"> Prefiro não dizer</p>
+      <p><input type="radio" name="Sexo" value="Outro"> Outro</p>
+
+      <h2>Qual seu grau?</h2>
+      <select name="escola" required>
+        <option disabled selected value="">Selecione</option>
+        <optgroup label="Ensino Brasileiro">
+          <option value="Ensino Fundamental">Ensino Fundamental</option>
+          <option value="Ensino Médio">Ensino Médio</option>
+          <option value="Faculdade">Faculdade</option>
+        </optgroup>
+      </select>
+
+      <h2>Ano da escola</h2>
+      <p><input type="radio" name="Ano" value="Fundamental1"> 1° ao 5°</p>
+      <p><input type="radio" name="Ano" value="Fundamental2"> 6° ao 9°</p>
+      <p><input type="radio" name="Ano" value="EnsinoMédio"> 1° ao 3° (Ensino Médio)</p>
+      <p><input type="radio" name="Ano" value="Faculdade"> Faculdade</p>
+
+      <label for="opniao">O que achou sobre o conteúdo?</label>
+      <textarea id="opniao" name="opniao" placeholder="Escreva aqui sua opinião..." required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+
+</body>
+</html>
